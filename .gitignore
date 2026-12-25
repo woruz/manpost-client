@@ -1,0 +1,57 @@
+# ==========================================
+# Build directories and generated files
+# ==========================================
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# ==========================================
+# Compiled binaries and libraries
+# ==========================================
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# ==========================================
+# CMake generated files
+# ==========================================
+*.cmake.user
+CMakeUserPresets.json
+
+# ==========================================
+# Qt generated files
+# ==========================================
+.qmake.stash
+*.pro.user
+*.qmlc
+*.jsc
+qmlcache/
+qt.conf
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+Thumbs.db
